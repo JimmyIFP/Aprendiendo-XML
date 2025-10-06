@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<empresa>
+    <!-- Información de la empresa -->
+    <nombre>Ficticia</nombre>
+    <ubicacion>Madrid</ubicacion>
+    <!-- Departamentos -->
+    <departamentos>
+        <departamento nombre="Ventas">
+            <empleados>
+                <empleado>
+                    <nombre>Juan</nombre>
+                    <puesto>Vendedor</puesto>
+                </empleado>
+                <empleado>
+                    <nombre>Maria</nombre>
+                    <puesto>Vendedor</puesto>
+                </empleado>
+                <empleado>
+                    <nombre>Pedro</nombre>
+                    <puesto>Vendedor</puesto>
+                </empleado>
+            </empleados>
+        </departamento>
+        <departamento nombre="Administracion">
+            <empleados>
+                <empleado>
+                    <nombre>Ana</nombre>
+                    <puesto>Gerente General</puesto>
+                </empleado>
+                <empleado>
+                    <nombre>Luis</nombre>
+                    <puesto>Gerente Operaciones</puesto>
+                </empleado>
+            </empleados>
+        </departamento>
+        <departamento nombre="Produccion">
+            <empleados>
+                <empleado>
+                    <nombre>Carlos</nombre>
+                    <puesto>Ingeniero</puesto>
+                </empleado>
+                <empleado>
+                    <nombre>Laura</nombre>
+                    <puesto>Diseñadora</puesto>
+                </empleado>
+            </empleados>
+        </departamento>
+    </departamentos>
+    <!-- Productos -->
+    <productos>
+        <producto codigo="P001">
+            <nombre>Raton</nombre>
+            <precio>19.99</precio>
+            <stock>50</stock>
+        </producto>
+        <producto codigo="P002">
+            <nombre>Teclado</nombre>
+            <precio>29.99</precio>
+            <stock>30</stock>
+        </producto>
+    </productos>
+</empresa>
