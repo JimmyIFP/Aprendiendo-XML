@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<formula>
+    <descripcion>Si x &lt; 10 &amp; y &gt; 5, el resultado es &apos;Alto&apos;.</descripcion>
+</formula>

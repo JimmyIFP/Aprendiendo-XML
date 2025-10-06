@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<factura>
+    <numero>12345</numero>
+    <fecha>05/09/25</fecha>
+    <cliente>
+        <nombre>Manuel</nombre>
+        <direccion>Calle Falsa 123</direccion>
+    </cliente>
+    <detalles>
+        <items>
+            <item>
+                <producto>Raton</producto>
+                <cantidad>2</cantidad>
+                <precioUnitario>19.99</precioUnitario>
+            </item>
+            <item>
+                <producto>Teclado</producto>
+                <cantidad>1</cantidad>
+                <precioUnitario>29.99</precioUnitario>
+            </item>
+        </items>
+    </detalles>
+
+</factura>

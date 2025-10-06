@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<empresa>
+    <departamentos>
+        <departamento nombre="Administracion">
+            <empleados>
+                <empleado>
+                    <nombre>James</nombre>
+                    <puesto>Ingeniero</puesto>
+                </empleado>
+                <empleado>
+                    <nombre>Mara</nombre>
+                    <puesto>Analista</puesto>
+                </empleado>
+            </empleados>
+        </departamento>
+        <departamento nombre="Ventas">
+            <empleados>
+                <empleado>
+                    <nombre>Ikigai</nombre>
+                    <puesto>Marketing</puesto>
+                </empleado>
+            </empleados>
+        </departamento>
+        <departamento nombre="Produccion">
+            <empleados>
+                <empleado>
+                    <nombre>Juan Jose</nombre>
+                    <puesto>Manager</puesto>
+                </empleado>
+            </empleados>
+        </departamento>
+    </departamentos>
+</empresa>

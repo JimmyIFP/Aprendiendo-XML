@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<stock>
+    <producto>
+        <codigo>X01</codigo>
+        <nombre>Producto A</nombre>
+        <stock>15</stock>
+    </producto>
+    <producto>
+        <codigo>X02</codigo>
+        <nombre>Producto B</nombre>
+        <stock>0</stock>
+    </producto>
+    <producto>
+        <codigo>X03</codigo>
+        <nombre>Producto C</nombre>
+        <stock>30</stock>
+    </producto>
+</stock>

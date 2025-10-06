@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<producto>
+    <nombre>Raton Inalambrico</nombre>
+    <descripcion>Raton con sensor IR</descripcion>
+    <precio>19.99</precio>
+</producto>

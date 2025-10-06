@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<inventario>
+    <item codigo="P100">
+        <nombre>Teclado</nombre>
+        <cantidad>50</cantidad>
+    </item>
+    <item codigo="P200">
+        <nombre>Raton</nombre>
+        <cantidad>100</cantidad>
+    </item>
+</inventario>
